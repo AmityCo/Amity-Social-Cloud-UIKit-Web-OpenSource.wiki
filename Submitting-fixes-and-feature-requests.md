@@ -14,7 +14,7 @@ For bugs and feature requests, please create an issue from the AmityUIKit reposi
 |---------------|:------------------------|
 
 
-Other related pages:
+**Other related pages:**
 
 * [Customizing Amity UIKit Open Source](https://github.com/EkoCommunications/AmityUiKitWeb-OpenSource/wiki/Customizing-Amity-UIKit-Open-Source)
 * [Contributing to Amity UIKit Open Source](https://github.com/EkoCommunications/AmityUiKitWeb-OpenSource/wiki/Contributing-to-Amity-UIKit-Open-Source)
