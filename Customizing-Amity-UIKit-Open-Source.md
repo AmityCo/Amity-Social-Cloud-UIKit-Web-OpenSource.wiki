@@ -9,4 +9,4 @@ We open-sourced our project so you will have complete control of the visual styl
 Other related pages:
 
 * [Contributing to Amity UIKit Open Source](https://github.com/EkoCommunications/AmityUiKitWeb-OpenSource/wiki/Contributing-to-Amity-UIKit-Open-Source)
-* Submitting fixes and feature requests
+* [Submitting fixes and feature requests](https://github.com/EkoCommunications/AmityUiKitWeb-OpenSource/wiki/Submitting-fixes-and-feature-requests)
