@@ -8,3 +8,7 @@
 * [Installing UIKit](https://github.com/EkoCommunications/AmityUiKitWeb-OpenSource/wiki/Installing-UIKit)
 * [Setup & Authentication](https://github.com/EkoCommunications/AmityUiKitWeb-OpenSource/wiki/Setup-&-Authentication)
 * [Using Themes](https://github.com/EkoCommunications/AmityUiKitWeb-OpenSource/wiki/Using-Themes)
+
+### UIKit Components
+* Social features
+* Chat features
