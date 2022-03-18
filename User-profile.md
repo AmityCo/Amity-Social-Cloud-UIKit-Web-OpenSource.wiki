@@ -13,9 +13,10 @@ There are 2 types of User profiles:
 ![](https://2150428603-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F-MX0mOAVWkotGme0iRzu%2Fuploads%2FGLv9Dsa6seEjqAT9DKhN%2Fother%20user%20profile.png?alt=media&token=12c7a1d8-8aa7-47cd-a37d-c11caf3b2be2)
 
 ## Components
-* User feed
-* Media Gallery
-* Following / Follower user list page
+* [User feed](https://github.com/EkoCommunications/AmityUiKitWeb-OpenSource/wiki/User-feed)
+* [Media Gallery](https://github.com/EkoCommunications/AmityUiKitWeb-OpenSource/wiki/User-Media-Gallery)
+* [Following / Follower user list page](https://github.com/EkoCommunications/AmityUiKitWeb-OpenSource/wiki/Following---Follower-user-list-page)
+ * [Follow request page](https://github.com/EkoCommunications/AmityUiKitWeb-OpenSource/wiki/Follow-request-page)
 
 # Features
 
