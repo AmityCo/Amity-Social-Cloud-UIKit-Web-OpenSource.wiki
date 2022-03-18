@@ -63,7 +63,7 @@ Mention users in a livestream post:
 
 You can create a live stream post in the console.
 
-You cannot create a live stream post via Web UIKit but you can view live stream videos using Web UIKit's live stream viewer. Refer to our Live Stream post documentation for details on how to view a live stream post.
+You cannot create a live stream post via Web UIKit but you can view live stream videos using Web UIKit's live stream viewer. Refer to our [Live Stream post documentation](https://github.com/EkoCommunications/AmityUiKitWeb-OpenSource/wiki/Livestream-post) for details on how to view a live stream post.
 
 | Feature | Description |
 | ------------- | ------------- |
