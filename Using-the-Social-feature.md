@@ -46,5 +46,5 @@ Amity UIKit provides already built UI elements on a single page. You can change 
      * [Media Gallery](https://github.com/EkoCommunications/AmityUiKitWeb-OpenSource/wiki/User-Media-Gallery)
      * [Following / Follower user list page](https://github.com/EkoCommunications/AmityUiKitWeb-OpenSource/wiki/Following---Follower-user-list-page)
      * [Follow request page](https://github.com/EkoCommunications/AmityUiKitWeb-OpenSource/wiki/Follow-request-page)
-* User profile edit page
-     * Profile Settings page
+* [User profile edit page](https://github.com/EkoCommunications/AmityUiKitWeb-OpenSource/wiki/User-profile-edit-page)
+     * [Profile Settings page](https://github.com/EkoCommunications/AmityUiKitWeb-OpenSource/wiki/Profile-Settings-page)
