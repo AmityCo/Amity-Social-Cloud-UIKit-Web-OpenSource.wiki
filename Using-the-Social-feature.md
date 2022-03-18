@@ -14,31 +14,31 @@ Amity UIKit provides already built UI elements on a single page. You can change 
 * [Community home page](https://github.com/EkoCommunications/AmityUiKitWeb-OpenSource/wiki/Community-home-page)
      * [Search communities](https://github.com/EkoCommunications/AmityUiKitWeb-OpenSource/wiki/Search-communities)
      * [Newsfeed](https://github.com/EkoCommunications/AmityUiKitWeb-OpenSource/wiki/Newsfeed)
-          * [Global feed]((https://github.com/EkoCommunications/AmityUiKitWeb-OpenSource/wiki/Newsfeed))
+          * [Global feed](https://github.com/EkoCommunications/AmityUiKitWeb-OpenSource/wiki/Newsfeed)
      * [Explore](https://github.com/EkoCommunications/AmityUiKitWeb-OpenSource/wiki/Explore)
           * [Recommended communities](https://github.com/EkoCommunications/AmityUiKitWeb-OpenSource/wiki/Recommended-communities)
           * [Top trending](https://github.com/EkoCommunications/AmityUiKitWeb-OpenSource/wiki/Top-trending-communities)
           * [Categories](https://github.com/EkoCommunications/AmityUiKitWeb-OpenSource/wiki/Categories)
-* My community
-* Community list by category page
-* Community creation page
-* Community settings
-     * Edit Profile page
-     * Members
-     * Permissions
-* Community Profile page
-     * Community feed
-     * Media gallery
-     * Community members page
-     * Transfer Moderator Role
+* [My community](https://github.com/EkoCommunications/AmityUiKitWeb-OpenSource/wiki/My-Community)
+* [Community list by category page](https://github.com/EkoCommunications/AmityUiKitWeb-OpenSource/wiki/Community-list-by-category-page)
+* [Community creation page](https://github.com/EkoCommunications/AmityUiKitWeb-OpenSource/wiki/Community-creation-page)
+* [Community settings](https://github.com/EkoCommunications/AmityUiKitWeb-OpenSource/wiki/Community-settings)
+     * [Edit Profile page](https://github.com/EkoCommunications/AmityUiKitWeb-OpenSource/wiki/Edit-Profile-page)
+     * [Members](https://github.com/EkoCommunications/AmityUiKitWeb-OpenSource/wiki/Members)
+     * [Permissions](https://github.com/EkoCommunications/AmityUiKitWeb-OpenSource/wiki/Permissions)
+* [Community Profile page](https://github.com/EkoCommunications/AmityUiKitWeb-OpenSource/wiki/Community-Profile-page)
+     * [Community feed](https://github.com/EkoCommunications/AmityUiKitWeb-OpenSource/wiki/Community-feed)
+     * [Media gallery](https://github.com/EkoCommunications/AmityUiKitWeb-OpenSource/wiki/Media-gallery)
+     * [Community members page](https://github.com/EkoCommunications/AmityUiKitWeb-OpenSource/wiki/Community-members-page)
+     * [Transfer Moderator Role](https://github.com/EkoCommunications/AmityUiKitWeb-OpenSource/wiki/Transfer-Moderator-Role)
 
 ### Post
-* Post creation
-     * Livestream post
-* Post Edit
+* [Post creation](https://github.com/EkoCommunications/AmityUiKitWeb-OpenSource/wiki/Post-Creation)
+     * [Livestream post](https://github.com/EkoCommunications/AmityUiKitWeb-OpenSource/wiki/Livestream-post)
+* [Post Edit](https://github.com/EkoCommunications/AmityUiKitWeb-OpenSource/wiki/Post-Edit)
 
 ### Comment
-* Comments
+* [Comments](https://github.com/EkoCommunications/AmityUiKitWeb-OpenSource/wiki/Comments)
 
 ### User
 * User profile
