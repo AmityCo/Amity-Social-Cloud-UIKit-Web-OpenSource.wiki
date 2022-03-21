@@ -12,3 +12,7 @@
 ### UIKit Components
 * [Social features](https://github.com/EkoCommunications/AmityUiKitWeb-OpenSource/wiki/Using-the-Social-feature)
 * Chat features
+
+### Others
+* [Event handling](https://github.com/EkoCommunications/AmityUiKitWeb-OpenSource/wiki/Event-handling)
+* [Roles & Permissions](https://github.com/EkoCommunications/AmityUiKitWeb-OpenSource/wiki/Roles-&-Permissions)
