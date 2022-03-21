@@ -2,7 +2,7 @@ See community interaction as it happens in a livestream post.
 
 Out Web UIKit  provides the livestream recording feature that allows you to record livestreams and broadcast simultaneously in real-time. You can also play historical streams when the livestream ends. 
 
-This section describes the livestream viewing feature in detail. Refer to our Livestream documentation to create a livestream in console.
+This section describes the livestream viewing feature in detail. Refer to our [Livestream documentation](https://docs.amity.co/video/web/live-stream) to create a livestream in console.
 
 A livestream post can be viewed in the following feeds:
 
