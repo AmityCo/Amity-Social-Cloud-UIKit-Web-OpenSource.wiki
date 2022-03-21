@@ -6,4 +6,4 @@ This section shows a list of recommended communities. Recommended communities ar
 | Feature | Description |
 | ------------- | ------------- |
 | Recommended Community list | A visual list of communities with the highest member count. The communities in the list are those where you are not a member yet. |
-| Navigation to Community profile | Select a community to go to its Community Profile page |
+| Navigation to Community profile | Select a community to go to its [Community Profile page](https://github.com/EkoCommunications/AmityUiKitWeb-OpenSource/wiki/Community-Profile-page) |
