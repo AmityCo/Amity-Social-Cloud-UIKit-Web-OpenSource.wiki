@@ -13,6 +13,45 @@ There are many pages and actions on AmityUIKit. Pages can be nested inside other
 | onEditCommunity | communityId | Edit community button is clicked |
 | onEditUser | userId | Edit user button is clicked |
 
+To pass handlers into UIKit you need to set `actionHandlers` prop for `AmityUiKitProvider`. All handlers are optional. If any is not passed, UIKit will use its own internal implementation.
+
+```js
+import { AmityUiKitProvider } from '@amityco/ui-kit';
+
+function MyApp() {
+  return (
+    <AmityUiKitProvider
+      actionHandlers={{
+        onChangePage: customOnChangePageHandler,
+        onClickCategory: customOnClickCategoryHandler,
+        onClickCommunity: customOnClickCommunityHandler,
+        onClickUser: customOnClickUserHandler,
+        onCommunityCreated: customOnCommunityCreatedHandler,
+        onEditCommunity: customOnEditCommunityHandler,
+        onEditUser: customOnEditUserHandler,
+      }}
+    >
+       ...
+    </AmityUiKitProvider>
+  );
+}
+```
+
+You can access any action handler using the `useAmityNavigationhook`.
+```js
+import { useAmityNavigation } from '@amityco/ui-kit';
+
+function MyComponent() {
+  const { onClickUser } = useAmityNavigation();
+
+  return (
+    <button onClick={() => onClickUser('myUser')}>
+       Show My User page
+    </button>
+  )
+}
+```
+
 ### Example
 
 When a user clicks on the user profile avatar at the post creator area, UIKit will open [User profile page](https://github.com/EkoCommunications/AmityUiKitWeb-OpenSource/wiki/User-profile). However, you can intercept the event and define your own logic.
