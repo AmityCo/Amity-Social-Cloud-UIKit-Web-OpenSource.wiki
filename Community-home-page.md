@@ -6,4 +6,9 @@ Show community feeds, search, or create new communities.
 
 * [Search communities](https://github.com/EkoCommunications/AmityUiKitWeb-OpenSource/wiki/Search-communities)
 * [Newsfeed](https://github.com/EkoCommunications/AmityUiKitWeb-OpenSource/wiki/Newsfeed)
+     * [Global feed](https://github.com/EkoCommunications/AmityUiKitWeb-OpenSource/wiki/Newsfeed)
 * [Explore](https://github.com/EkoCommunications/AmityUiKitWeb-OpenSource/wiki/Explore)
+     * [Recommended communities](https://github.com/EkoCommunications/AmityUiKitWeb-OpenSource/wiki/Recommended-communities)
+     * [Top trending](https://github.com/EkoCommunications/AmityUiKitWeb-OpenSource/wiki/Top-trending-communities)
+     * [Categories](https://github.com/EkoCommunications/AmityUiKitWeb-OpenSource/wiki/Categories)
+         
