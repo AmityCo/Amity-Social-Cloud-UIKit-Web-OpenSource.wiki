@@ -10,4 +10,4 @@ The Community Newsfeed consists of a Global Feed.
 | Feature | Description |
 | ------------- | ------------- |
 | Global feed | Scroll vertically to see a list of posts in your global feed |
-| Custom post ranking | The posts will be ranked according to a score-sorting mechanism. Refer to Custom Post Ranking for more information about this feature. |
+| Custom post ranking | The posts will be ranked according to a score-sorting mechanism. Refer to [Custom Post Ranking](https://docs.amity.co/social/web/feed-and-timeline/custom-post-ranking) for more information about this feature. |
