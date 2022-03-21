@@ -7,4 +7,4 @@ This page shows a list of all communities that belong to a specific category sor
 | Feature | Description |
 | ------------- | ------------- |
 | Community list by category | List of all communities that belong to the selected category sorted in alphabetical order |
-| Navigation to Community Profile page | Select a community to go to the Community Profile page |
+| Navigation to Community Profile page | Select a community to go to the [Community Profile page](https://github.com/EkoCommunications/AmityUiKitWeb-OpenSource/wiki/Community-Profile-page) |
