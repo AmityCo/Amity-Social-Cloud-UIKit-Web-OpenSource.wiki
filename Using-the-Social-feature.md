@@ -72,7 +72,7 @@ Amity UIKit provides already built UI elements on a single page. You can change 
      * [Community feed](https://github.com/EkoCommunications/AmityUiKitWeb-OpenSource/wiki/Community-feed)
      * [Media gallery](https://github.com/EkoCommunications/AmityUiKitWeb-OpenSource/wiki/Media-gallery)
      * [Community members page](https://github.com/EkoCommunications/AmityUiKitWeb-OpenSource/wiki/Community-members-page)
-     * [Transfer Moderator Role](https://github.com/EkoCommunications/AmityUiKitWeb-OpenSource/wiki/Transfer-Moderator-Role)
+          * [Transfer Moderator Role](https://github.com/EkoCommunications/AmityUiKitWeb-OpenSource/wiki/Transfer-Moderator-Role)
 
 ### Post
 * [Post creation](https://github.com/EkoCommunications/AmityUiKitWeb-OpenSource/wiki/Post-Creation)
