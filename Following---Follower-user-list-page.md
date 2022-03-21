@@ -1,6 +1,6 @@
 In the **Following** page, you will see the list of other users that you're following. In the **Follower** page, you will see a list of users who are following you.
 
-### List of users that you are following
+### List of users you are following
 ![](https://2150428603-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F-MX0mOAVWkotGme0iRzu%2Fuploads%2FEvFvXoioC2ScjthPcSZS%2Ffollowing.png?alt=media&token=b32a0504-8aa3-427a-89c8-25e34ef9b2e0)
 
 ### List of users following you
