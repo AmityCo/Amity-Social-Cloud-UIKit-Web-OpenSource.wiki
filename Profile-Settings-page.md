@@ -7,5 +7,5 @@ A section for managing your profile settings.
 
 | Feature | Description |
 | ------------- | ------------- |
-| Edit profile | Shows the User profile edit page for editing your profile |
+| Edit profile | Shows the [User profile edit page](https://github.com/EkoCommunications/AmityUiKitWeb-OpenSource/wiki/User-profile-edit-page) for editing your profile |
 
