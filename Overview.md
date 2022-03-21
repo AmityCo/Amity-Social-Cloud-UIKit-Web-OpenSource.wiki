@@ -12,4 +12,4 @@ In the current state, our Social module can be used. This module can be integrat
 
 | Module | Description |
 | ------------- | ------------- |
-| Community(Group) Module | A feature for Social media where you can create community, post content, and see new content generated via Feed |
+| [Community(Group) Module](https://github.com/EkoCommunications/AmityUiKitWeb-OpenSource/wiki/Using-the-Social-feature) | A feature for Social media where you can create community, post content, and see new content generated via Feed |
