@@ -7,4 +7,4 @@ This page shows a list of the most recent chats.
 | Feature | Description |
 | ------------- | ------------- |
 | Recent chat list | List of the most recent chat  |
-| Navigation to Message list | Selecting a chat will show the message thread in the chatroom ​ |
+| Navigation to Message list | Selecting a chat will show the message thread in the [chatroom](https://github.com/EkoCommunications/AmityUiKitWeb-OpenSource/wiki/Chat-room) ​ |
