@@ -11,5 +11,5 @@
 ### You can perform the following actions for each member:
 
 1. Report user
-2. Promote to moderator
+2. [Promote to moderator](https://github.com/EkoCommunications/AmityUiKitWeb-OpenSource/wiki/Transfer-Moderator-Role)
 3. Remove from community
