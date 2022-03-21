@@ -28,8 +28,8 @@ Below are the different views of the community profile page depending on your ro
 | Feature | Description |
 | ------------- | ------------- |
 | Becoming a member | Click Join to join a community |
-| Post creation | Click Post to create a post |
-| Community profile update | Edit community profile |
-| Community Settings | Edit community settings |
-| Transfer moderator role | Promote a community member to a moderator |
+| Post creation | Click Post to [create a post](https://github.com/EkoCommunications/AmityUiKitWeb-OpenSource/wiki/Post-Creation) |
+| Community profile update | [Edit community profile] (https://github.com/EkoCommunications/AmityUiKitWeb-OpenSource/wiki/Edit-Profile-page)|
+| Community Settings | [Edit community settings](https://github.com/EkoCommunications/AmityUiKitWeb-OpenSource/wiki/Community-settings) |
+| [Transfer moderator role](https://github.com/EkoCommunications/AmityUiKitWeb-OpenSource/wiki/Transfer-Moderator-Role) | Promote a community member to a moderator |
 | Leave Community | Click to leave the community. If you are the last remaining moderator in the community you need to transfer your moderator role to other members. |
