@@ -54,4 +54,22 @@ function MyComponent() {
 
 ### Example
 
-When a user clicks on the user profile avatar at the post creator area, UIKit will open [User profile page](https://github.com/EkoCommunications/AmityUiKitWeb-OpenSource/wiki/User-profile). However, you can intercept the event and define your own logic.
+When a user clicks on the user profile avatar at the post creator area, UIKit will open [User profile page](https://github.com/EkoCommunications/AmityUiKitWeb-OpenSource/wiki/User-profile). However, you can intercept the event and define your own logic. Let’s say you want to override the default logic and open your own modal showing the user profile instead of navigating to the user profile page.
+
+```js
+function openUserProfileModal(userId) {
+  ...
+}
+
+function MyApp() {
+  return (
+    <AmityUiKitProvider
+      actionHandlers={{
+        onClickUser: userId => openUserProfileModal(userId),
+      }}
+    >
+      ...
+    </AmityUiKitProvider>
+  );
+}
+```
