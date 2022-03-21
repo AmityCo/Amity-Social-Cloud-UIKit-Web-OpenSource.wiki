@@ -7,7 +7,7 @@ This page shows all community members and moderators as well as the ability to a
 | Feature | Description |
 | ------------- | ------------- |
 | Members list | List of all the members of the community |
-| Moderators list | List of all the members of the community |
+| Moderators list | List of all the moderators of the community |
 | Add Members | Add members to the community |
 
 **You can perform the following actions on each member:**
