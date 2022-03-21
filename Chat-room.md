@@ -29,7 +29,7 @@ This page shows a list of the most recent chats.
 
 | Feature | Description |
 | ------------- | ------------- |
-| Send Image | Allows you to send an image message._ Note:This is currently not supported yet._ |
+| Send Image | Allows you to send an image message. _ Note:This is currently not supported yet._ |
 | Send file | Allows you to attach a file in the message. _Note:This is currently not supported yet._ |
 | Compose bar | You can compose the message that you want to send here. |
 | Send | Button for sending your message. _Note: Pressing Enter will also send the message._ |
