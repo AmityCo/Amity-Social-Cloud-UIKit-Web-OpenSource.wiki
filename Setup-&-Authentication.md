@@ -4,9 +4,9 @@
 
 After logging in Console:
 
-1. Click Settings to expand the menu.
-1. Select Security.
-1. In the Security page, you can find the API key in the Keys section.
+1. Click **Settings** to expand the menu.
+1. Select **Security**.
+1. In the **Security** page, you can find the API key in the **Keys** section.
 
 |![](https://2150428603-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F-MX0mOAVWkotGme0iRzu%2Fuploads%2FAMboupka7tVqFZL2g6Yg%2Fwebconsole.png?alt=media&token=193cec6a-0ba7-4eed-8246-6785a84b24cd)|
 |:--:|
