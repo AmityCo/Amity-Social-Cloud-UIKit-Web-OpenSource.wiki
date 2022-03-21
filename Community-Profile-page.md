@@ -4,9 +4,10 @@ This page shows the profile of a community including its own feed.
 
 ### Components
 
-* Community feed
-* Media Gallery
-* Community Members
+* [Community feed](https://github.com/EkoCommunications/AmityUiKitWeb-OpenSource/wiki/Community-feed)
+* [Media Gallery](https://github.com/EkoCommunications/AmityUiKitWeb-OpenSource/wiki/Media-gallery)
+* [Community Members](https://github.com/EkoCommunications/AmityUiKitWeb-OpenSource/wiki/Community-members-page)
+     * [Transfer Moderator Role](https://github.com/EkoCommunications/AmityUiKitWeb-OpenSource/wiki/Transfer-Moderator-Role)
 
 Below are the different views of the community profile page depending on your role and permission.
 
