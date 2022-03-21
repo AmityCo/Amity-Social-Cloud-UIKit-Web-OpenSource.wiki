@@ -7,4 +7,4 @@ A list of the latest top trending communities. Top trending communities are comm
 | Feature | Description |
 | ------------- | ------------- |
 | Top trending Community list | Visual list of communities with the highest number of members. It can be a combination of communities where you may or may not be a member of. |
-| Navigation to Community profile | Select a community to go to its Community Profile page. |
+| Navigation to Community profile | Select a community to go to its [Community Profile page](https://github.com/EkoCommunications/AmityUiKitWeb-OpenSource/wiki/Community-Profile-page). |
