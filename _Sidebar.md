@@ -4,6 +4,7 @@
 * [Submitting fixes and feature requests](https://github.com/EkoCommunications/AmityUiKitWeb-OpenSource/wiki/Submitting-fixes-and-feature-requests)
 
 ### Getting Started
+* [Introduction](https://github.com/EkoCommunications/AmityUiKitWeb-OpenSource/wiki)
 * [Overview](https://github.com/EkoCommunications/AmityUiKitWeb-OpenSource/wiki/Overview)
 * [Installing UIKit](https://github.com/EkoCommunications/AmityUiKitWeb-OpenSource/wiki/Installing-UIKit)
 * [Setup & Authentication](https://github.com/EkoCommunications/AmityUiKitWeb-OpenSource/wiki/Setup-&-Authentication)
