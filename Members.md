@@ -12,7 +12,7 @@ This page shows all community members and moderators as well as the ability to a
 
 **You can perform the following actions on each member:**
 1. Report user
-1. Promote to moderator
+1. [Promote to moderator](https://github.com/EkoCommunications/AmityUiKitWeb-OpenSource/wiki/Transfer-Moderator-Role)
 1. Remove from community
 
 **You can perform the following actions on each moderator:**
