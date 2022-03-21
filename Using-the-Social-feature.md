@@ -83,7 +83,6 @@ Amity UIKit provides already built UI elements on a single page. You can change 
 
 ### Comment
 * [Comments](https://github.com/EkoCommunications/AmityUiKitWeb-OpenSource/wiki/Comments)
-* [Like button](https://github.com/EkoCommunications/AmityUiKitWeb-OpenSource/wiki/Like-button)
 
 ### User
 * [User profile](https://github.com/EkoCommunications/AmityUiKitWeb-OpenSource/wiki/User-profile)
