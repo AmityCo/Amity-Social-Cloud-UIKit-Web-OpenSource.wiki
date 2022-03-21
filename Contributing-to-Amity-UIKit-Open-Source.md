@@ -5,13 +5,8 @@ Like any other open source projects, changes that you will contribute to our ope
 
 
 1. Navigate to the AmityUIKit OpenSource project at [AmityUiKitWeb OpenSource](https://github.com/EkoCommunications/AmityUiKitWeb-OpenSource).
-1. Fork the project. GitHub will take you to your forked copy of the AmityUIKit OpenSource repository.
-1. Clone your fork with the command line, GitHub CLI, or GitHub Desktop.
-1. You can go ahead and make a few changes to the project using your text editor.
-1. Stage and commit your changes. 
-1. Push your changes to the repository.
-1. Head on over to the repository on GitHub where your project lives and create a Pull Request.
-1. Make sure to provide a title and description of your changes.
+1. Create a Pull Request.
+1. Provide a title and description for your pull request.
 
 
 
