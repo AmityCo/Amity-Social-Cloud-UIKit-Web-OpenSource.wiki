@@ -23,5 +23,5 @@ There are 2 types of User profiles:
 | Feature | Description |
 | ------------- | ------------- |
 | User Profile | View user display name and description |
-| Post creation | Click **Post** to create a post on your timeline |
-| User profile Edit | Click **Edit profile** to open User profile edit page and update your profile |
+| Post creation | Click **Post** to [create a post](https://github.com/EkoCommunications/AmityUiKitWeb-OpenSource/wiki/Post-Creation) on your timeline |
+| User profile Edit | Click **Edit profile** to open [User profile edit page](https://github.com/EkoCommunications/AmityUiKitWeb-OpenSource/wiki/User-profile-edit-page) and update your profile |
