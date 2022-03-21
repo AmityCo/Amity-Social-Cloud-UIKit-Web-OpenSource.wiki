@@ -36,15 +36,20 @@ Amity UIKit provides already built UI elements on a single page. You can change 
 * [Post creation](https://github.com/EkoCommunications/AmityUiKitWeb-OpenSource/wiki/Post-Creation)
      * [Livestream post](https://github.com/EkoCommunications/AmityUiKitWeb-OpenSource/wiki/Livestream-post)
 * [Post Edit](https://github.com/EkoCommunications/AmityUiKitWeb-OpenSource/wiki/Post-Edit)
+* [Post rendering](https://github.com/EkoCommunications/AmityUiKitWeb-OpenSource/wiki/Post-rendering)
+* [Like button](https://github.com/EkoCommunications/AmityUiKitWeb-OpenSource/wiki/Like-button)
 
 ### Comment
 * [Comments](https://github.com/EkoCommunications/AmityUiKitWeb-OpenSource/wiki/Comments)
+* [Like button](https://github.com/EkoCommunications/AmityUiKitWeb-OpenSource/wiki/Like-button)
 
 ### User
 * [User profile](https://github.com/EkoCommunications/AmityUiKitWeb-OpenSource/wiki/User-profile)
      * [User feed](https://github.com/EkoCommunications/AmityUiKitWeb-OpenSource/wiki/User-feed)
      * [Media Gallery](https://github.com/EkoCommunications/AmityUiKitWeb-OpenSource/wiki/User-Media-Gallery)
-     * [Following / Follower user list page](https://github.com/EkoCommunications/AmityUiKitWeb-OpenSource/wiki/Following---Follower-user-list-page)
-     * [Follow request page](https://github.com/EkoCommunications/AmityUiKitWeb-OpenSource/wiki/Follow-request-page)
 * [User profile edit page](https://github.com/EkoCommunications/AmityUiKitWeb-OpenSource/wiki/User-profile-edit-page)
      * [Profile Settings page](https://github.com/EkoCommunications/AmityUiKitWeb-OpenSource/wiki/Profile-Settings-page)
+
+### Follow/Unfollow
+     * [Following / Follower user list page](https://github.com/EkoCommunications/AmityUiKitWeb-OpenSource/wiki/Following---Follower-user-list-page)
+      * [Follow request page](https://github.com/EkoCommunications/AmityUiKitWeb-OpenSource/wiki/Follow-request-page)
