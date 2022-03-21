@@ -6,4 +6,4 @@ Easily search for communities by providing the community name.
 
 | Feature | Description |
 | ------------- | ------------- |
-| Search communities | Input the name of the community you want to search. Clicking the community from the returned list will take you to the community's profile page. |
+| Search communities | Input the name of the community you want to search. Clicking the community from the returned list will take you to the [community's profile page](https://github.com/EkoCommunications/AmityUiKitWeb-OpenSource/wiki/Community-Profile-page). |
