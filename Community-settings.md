@@ -8,7 +8,7 @@ Community settings can be accessed by clicking the Edit profile button in the Co
 
 | Feature | Description |
 | ------------- | ------------- |
-| Edit profile page | Access to the Community Profile Edit page  |
-| Community Members page | Access to the Community member page |
-| Permissions page | Access to the Permissions page |
-| Navigation to Community Profile | Navigates back to the community profile page |
+| Edit profile page | Access to the [Community Profile Edit page](https://github.com/EkoCommunications/AmityUiKitWeb-OpenSource/wiki/Edit-Profile-page)  |
+| Community Members page | Access to the [Community member page](https://github.com/EkoCommunications/AmityUiKitWeb-OpenSource/wiki/Members) |
+| Permissions page | Access to the [Permissions page](https://github.com/EkoCommunications/AmityUiKitWeb-OpenSource/wiki/Permissions) |
+| Navigation to Community Profile | Navigates back to the [community profile page](https://github.com/EkoCommunications/AmityUiKitWeb-OpenSource/wiki/Community-Profile-page) |
