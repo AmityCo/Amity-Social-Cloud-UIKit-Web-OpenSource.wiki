@@ -3,6 +3,48 @@
 # Using as a whole feature with the default settings
 This is the quickest way to start using the Community feature. All the default logic and navigations have already been defined.
 
+### Usage
+First, you need to get your api key and authToken from the authorization server. Then, to render the whole social kit:
+
+```js
+import { AmityUiKitProvider, AmityUiKitSocial } from '@amityco/ui-kit';
+
+function MyApp() {
+  return (
+    <AmityUiKitProvider
+      apiKey={...}
+      authToken={...}
+      userId="myUserId"
+      displayName="myUserName"
+    >
+      <AmityUiKitSocial />
+    </AmityUiKitProvider>
+  );
+}
+```
+### To render the user feed only:
+```js
+import { PostTargetType } from '@amityco/js-sdk'
+import { AmityUiKitProvider, AmityUiKitFeed } from '@amityco/ui-kit';
+
+function UserFeedPage({ user, isMe }) {
+  return (
+    <AmityUiKitProvider
+  	apiKey={...}
+  	authToken={...}
+  	userId="myUserId"
+  	displayName="myUserName"
+    >
+  	<AmityUiKitFeed
+        targetType={isMe ? PostTargetType.MyFeed : PostTargetType.UserFeed}
+        targetId={user.userId}
+        showPostCreator={isMe}
+      />
+    </AmityUiKitProvider>
+  );
+}
+```
+
 # Our Components
 
 ### Component customization limitation
@@ -51,5 +93,5 @@ Amity UIKit provides already built UI elements on a single page. You can change 
      * [Profile Settings page](https://github.com/EkoCommunications/AmityUiKitWeb-OpenSource/wiki/Profile-Settings-page)
 
 ### Follow/Unfollow
-     * [Following / Follower user list page](https://github.com/EkoCommunications/AmityUiKitWeb-OpenSource/wiki/Following---Follower-user-list-page)
-      * [Follow request page](https://github.com/EkoCommunications/AmityUiKitWeb-OpenSource/wiki/Follow-request-page)
+* [Following / Follower user list page](https://github.com/EkoCommunications/AmityUiKitWeb-OpenSource/wiki/Following---Follower-user-list-page)
+* [Follow request page](https://github.com/EkoCommunications/AmityUiKitWeb-OpenSource/wiki/Follow-request-page)
