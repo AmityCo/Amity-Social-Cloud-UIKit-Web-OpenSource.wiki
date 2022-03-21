@@ -10,5 +10,40 @@ A single post UI is composed of 1 or more blocks. This allows reusability of blo
 This is an example of an image post which contains three tableview cells. Top cell represents the header, middle cell contains content and bottom cell is footer cell.
 
 
-| :memo:        | For now, we only export footer from UIKit - AmityPostEngagementBar.      |
+| :memo:        | For now, we only export footer from `UIKit - AmityPostEngagementBar`.      |
 |---------------|:------------------------|
+
+## Creating UI for custom posts
+
+First, you need to create your custom renderer.
+
+```js
+import { AmityPostContainer, AmityPostEngagementBar } from '@amityco/ui-kit';
+
+function CustomPostRenderer({ className, post }) {
+  return (
+    <AmityPostContainer className={className}>
+      ...
+
+      <AmityPostEngagementBar postId={post.postId} />
+    </AmityPostContainer>
+  );
+}
+```
+
+Then, you need to pass your renderer into `AmityUiKitProvider`
+
+```js
+function MyApp() {
+  return (
+    <AmityUiKitProvider
+      postRenderers={{
+        customPostDataType: CustomPostRenderer,
+        image: CustomImagePostRenderer,
+      }}
+    >
+      ...
+    </AmityUiKitProvider>
+  );
+}
+```
