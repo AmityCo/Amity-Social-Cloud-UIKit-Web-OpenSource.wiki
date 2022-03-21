@@ -1,4 +1,4 @@
-This page provides option managing the community settings.
+This page is where you can modify community settings.
 
 ![](https://2150428603-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F-MX0mOAVWkotGme0iRzu%2Fuploads%2F9VHMcozgyGOEyD3WvWNJ%2Fcommunity%20settings.png?alt=media&token=40d1216f-deda-46b2-bdaf-aadd6bb0198b)
 
