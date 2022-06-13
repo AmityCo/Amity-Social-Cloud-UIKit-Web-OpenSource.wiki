@@ -17,14 +17,14 @@ After logging in Console:
 ```js
 export default function Wrapper({ apiKey, apiEndpoint, userId, displayName }) => {
   return (
-    <UiKitProvider
+    <AmityUIKitProvider
       apiKey={apiKey}
       apiEndpoint={apiEndpoint}
       userId={userId}
       displayName={displayName || userId}
     >
       <App />
-    </UiKitProvider>
+    </AmityUIKitProvider>
   )
 }
 ```
