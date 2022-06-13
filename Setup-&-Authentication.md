@@ -58,7 +58,7 @@ export default function Wrapper({ apiKey, apiEndpoint, userId, displayName }) =>
   const handleDisconnected = () => console.log(“disconnected”);
 
   return (
-    <UiKitProvider
+    <AmityUIKitProvider
       ref={ref}
       apiKey={apiKey}
       apiEndpoint={apiEndpoint}
@@ -70,7 +70,7 @@ export default function Wrapper({ apiKey, apiEndpoint, userId, displayName }) =>
       <App
          connect={handleConnect}
          disconnect={handleDisconnect} />
-    </UiKitProvider>
+    </AmityUIKitProvider>
   )
 }
 ```
