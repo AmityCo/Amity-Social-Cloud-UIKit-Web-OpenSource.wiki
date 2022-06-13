@@ -1,14 +1,14 @@
-# The UiKitProvider
+# The AmityUiKitProvider
 
-At the core of your project, you will need to import and decorate your application with the `UiKitProvider`.
+At the core of your project, you will need to import and decorate your application with the `AmityUiKitProvider`.
 
 ```js
-import { UiKitProvider } from ‘@amityco/ui-kit’
+import { AmityUiKitProvider } from ‘@amityco/ui-kit’
 
 export default function App() {
-  return <UiKitProvider>
+  return <AmityUiKitProvider>
     <YourApp />
-  </UiKitProvider>
+  </AmityUiKitProvider>
 }
 ```
 
